@@ -10,7 +10,12 @@ Ensuite, il faut importer le fichier situé dans le dossier BDD nommé "db_fredy
 
 ![Etapes import Base De Données](http://www.image-heberg.fr/files/15226847731895886697.jpg)
 
-Ouvrez php my admin et cliquer sur 'importer', onglet affecté au _chiffre 1_ sur l'image. Ensuite cliquez sur "Choisir un fichier" (_chiffre 2_) et allez chercher dans le répertoire "./fredy/BDD" le fichier nommé "db_fredy.sql"  (_étape 3_). Enfin, cliquez sur "ouvrir" (_étape 4_) pour voir ce fichier être importé dans votre serveur de données. Si la base de données db_fredy est déjà existante, elle sera effacée et recréée, vous n'avez donc pas à la supprimer manuellement ou pas commandes SQL.
+Ouvrez php my admin :
+1. cliquer sur 'importer', onglet affecté au _chiffre 1_ sur l'image. 
+2. cliquez sur "Choisir un fichier" (_chiffre 2_) 
+3. chercher dans le répertoire "./fredy/BDD" le fichier nommé "db_fredy.sql"  (_étape 3_)
+4. Enfin, cliquez sur "ouvrir" (_étape 4_) pour voir ce fichier être importé dans votre serveur de données. 
+Si la base de données db_fredy est déjà existante, elle sera effacée et recréée, vous n'avez donc pas à la supprimer manuellement ou pas commandes SQL.
 
 
 Une fois la base de données installée, vous pourrez librement aller sur le site Fredy, en localhost. La page d’accueil est index.php
