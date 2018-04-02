@@ -4,6 +4,7 @@ Il est impératif que le projet parent soit dans un dossier nommé 'Fredy' ![dos
 
 Pour commencer il faut importer le fichier situé dans le dossier BDD nommé "db_fredy.sql" dans votre base données ![Etapes import Base De Données](http://www.image-heberg.fr/files/15226847731895886697.jpg)
 
+![suivre2](http://www.image-heberg.fr/files/15226847731895886697.jpg)
 
 Une fois la base de données installée, vous pourrez librement aller sur le site Fredy, en localhost. La page d'acceuil est index.php
 
