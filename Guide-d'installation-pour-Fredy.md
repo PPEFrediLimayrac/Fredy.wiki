@@ -15,6 +15,7 @@ Ouvrez php my admin :
 2. cliquez sur "Choisir un fichier" (_chiffre 2_) 
 3. chercher dans le répertoire "./fredy/BDD" le fichier nommé "db_fredy.sql"  (_étape 3_)
 4. Enfin, cliquez sur "ouvrir" (_étape 4_) pour voir ce fichier être importé dans votre serveur de données. 
+
 Si la base de données db_fredy est déjà existante, elle sera effacée et recréée, vous n'avez donc pas à la supprimer manuellement ou pas commandes SQL.
 
 
