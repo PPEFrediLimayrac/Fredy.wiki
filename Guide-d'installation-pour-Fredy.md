@@ -2,7 +2,7 @@ Bienvenue sur le projet Fredy réalisé par l'équipe du plot1 de PPE de l'insti
 
 Après avoir récupéré le projet fredy sur votre envireonnement personnel, vous devrez vous assurer d'effectuer les étapes qui vons suivre. Bonne lecture !
 
-Il est impératif que le projet parent soit dans un **dossier nommé 'Fredy'** 
+Il est impératif que le projet parent soit dans un **dossier nommé 'Fredy', à la racine du serveur !** 
 
 ![dossier parent 'fredy'](http://www.image-heberg.fr/files/1522684854259607136.jpg)
 
