@@ -7,7 +7,8 @@ Il s'agit du paramètre par défaut utilisé par l'application.
 Pour le modifier, il vous faut: 
 1. aller dans le dossier "includes"
 2. ouvrir le fichier "init.php" 
-3. modifier la ligne _define('APPLINAME', 'Fredy');_ en changeant la valeur _Fredy_ pour une autre valeur, le nom du dossier parent de votre projet.
+3. modifier la ligne _define('APPLINAME', 'Fredy');_ en changeant la valeur _Fredy_ par le nom du dossier parent de votre projet.
+
 
 ![dossier parent 'fredy'](http://www.image-heberg.fr/files/1522684854259607136.jpg)
 
